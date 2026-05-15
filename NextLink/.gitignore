@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/data/logs/*
+/data/captures/*
+.vscode/
+.idea/
